@@ -1,0 +1,13 @@
+Case study:
+- Reward: The more a root produces the more it is reward by plant; both split and res_split variates in (0,1)
+- Source-sink: the less resources a root has store, the more it is helped by the plant; both split and res_split variates in (0,1)
+- equal redistribution: redistribution is equal for every root while their uptake goes fully to central memory and it is then redistributed. split = 1, res_split variates in (0,1)
+- no redistribution: no redistribution from plant to root. split value variates in (0,1) while res_split = 0
+- path min: priority is static, uptake goes fully to plant and there is no redistribution: split = 1, res_split = 0
+
+Resources:
+- equidistance (50, 0, 0) (-50, 0, 0) [cm]
+- ris1 far (150, 0, 0) (-50, 0, 0) [cm]
+-ris2 far (50, 0, 0) (-150, 0, 0) [cm]
+
+root spawn position: (0, 0, 50)
